@@ -2,7 +2,7 @@
 Creem 3 grups
 * Algebraic
 * Codi _javascript_
-* Entendre _g9_
+* Entendre [g9](http://omrelli.ug/g9)
 
 ## Dia 19/9
 
